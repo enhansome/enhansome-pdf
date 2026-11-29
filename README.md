@@ -19,8 +19,8 @@ A curated list of free software (FOSS) resources around PDF files
 
 ## Viewers
 
-* [KOReader](https://github.com/koreader/koreader) ⭐ 31,381 | 🐛 1,401 | 🌐 Lua | 📅 2026-11-27: a document viewer primarily aimed at e-ink readers also available on Android
-* [Librera FD](https://github.com/foobnix/LibreraReader) ⭐ 5,088 | 🐛 543 | 🌐 C | 📅 2026-11-27: a document viewer for Android with customizable text-to-speech
+* [KOReader](https://github.com/koreader/koreader) ⭐ 31,410 | 🐛 1,404 | 🌐 Lua | 📅 2026-11-28: a document viewer primarily aimed at e-ink readers also available on Android
+* [Librera FD](https://github.com/foobnix/LibreraReader) ⭐ 5,089 | 🐛 548 | 🌐 C | 📅 2026-11-28: a document viewer for Android with customizable text-to-speech
 * [vue-pdf](https://github.com/FranckFreiburger/vue-pdf) ⭐ 2,292 | 🐛 254 | 🌐 JavaScript | 📅 2024-07-24: vue.js pdf viewer
 * [react-native-pdf](https://github.com/wonday/react-native-pdf) ⭐ 1,815 | 🐛 401 | 🌐 JavaScript | 📅 2026-11-13: a react native PDF view component
 * [PdfViewPager](https://github.com/voghDev/PdfViewPager) ⭐ 1,713 | 🐛 43 | 🌐 Java | 📅 2026-09-21: Android widget to display PDF documents in your Activities or Fragments
@@ -28,22 +28,22 @@ A curated list of free software (FOSS) resources around PDF files
 
 ## Data Extraction
 
-* [xberg](https://github.com/xberg-io/xberg) ⭐ 9,627 | 🐛 20 | 🌐 Rust | 📅 2026-11-28: a Rust-core document intelligence framework that extracts text, tables, metadata, and images from PDFs and 97+ formats, with optional Tesseract OCR and bindings for 11 languages.
+* [xberg](https://github.com/xberg-io/xberg) ⭐ 9,629 | 🐛 47 | 🌐 Rust | 📅 2026-11-29: a Rust-core document intelligence framework that extracts text, tables, metadata, and images from PDFs and 97+ formats, with optional Tesseract OCR and bindings for 11 languages.
 * [Tabula](https://github.com/tabulapdf/tabula) ⭐ 7,500 | 🐛 541 | 🌐 CSS | 📅 2025-03-14: an application for extracting tables
-* [camelot](https://github.com/camelot-dev/camelot) ⭐ 3,862 | 🐛 51 | 🌐 Python | 📅 2026-11-27: PDF Table Extraction
-* [invoice2data](https://github.com/invoice-x/invoice2data) ⭐ 2,255 | 🐛 22 | 🌐 Python | 📅 2026-11-24: Swiss-army knife for structured data extraction from pdf documents.
+* [camelot](https://github.com/camelot-dev/camelot) ⭐ 3,862 | 🐛 49 | 🌐 Python | 📅 2026-11-28: PDF Table Extraction
+* [invoice2data](https://github.com/invoice-x/invoice2data) ⭐ 2,256 | 🐛 22 | 🌐 Python | 📅 2026-11-24: Swiss-army knife for structured data extraction from pdf documents.
 * [pdftotext](https://manpages.debian.org/stretch/poppler-utils/pdftotext.1.en.html): an application that converts Portable Document Format (PDF) files to plain text. Part of poppler-utils.
 * [pdfminer.six](https://pypi.org/project/pdfminer.six/): a Python library for extracting information from PDF documents
-  * [pdfplumber](https://github.com/jsvine/pdfplumber) ⭐ 10,937 | 🐛 144 | 🌐 Python | 📅 2026-11-21: Plumb a PDF for detailed information about each text character, rectangle, and line. Plus: Table extraction and visual debugging.
+  * [pdfplumber](https://github.com/jsvine/pdfplumber) ⭐ 10,939 | 🐛 144 | 🌐 Python | 📅 2026-11-21: Plumb a PDF for detailed information about each text character, rectangle, and line. Plus: Table extraction and visual debugging.
 
 ## Generators
 
 Anything that can produce PDF files from scratch:
 
-* [react-pdf](https://github.com/diegomura/react-pdf) ⭐ 16,865 | 🐛 275 | 🌐 TypeScript | 📅 2026-11-28: Create PDF files using React
-* [prawn](https://github.com/prawnpdf/prawn) ⭐ 4,820 | 🐛 105 | 🌐 Ruby | 📅 2026-11-24: a pure Ruby PDF generation library
-* [mpdf](https://github.com/mpdf/mpdf) ⭐ 4,705 | 🐛 378 | 🌐 PHP | 📅 2026-11-16: PHP library generating PDF files from UTF-8 encoded HTML
-* [markdown-pdf](https://github.com/alanshaw/markdown-pdf) ⭐ 2,880 | 🐛 91 | 🌐 JavaScript | 📅 2023-10-19: Markdown to PDF converter
+* [react-pdf](https://github.com/diegomura/react-pdf) ⭐ 16,866 | 🐛 267 | 🌐 TypeScript | 📅 2026-11-28: Create PDF files using React
+* [prawn](https://github.com/prawnpdf/prawn) ⭐ 4,821 | 🐛 105 | 🌐 Ruby | 📅 2026-11-24: a pure Ruby PDF generation library
+* [mpdf](https://github.com/mpdf/mpdf) ⭐ 4,705 | 🐛 379 | 🌐 PHP | 📅 2026-11-16: PHP library generating PDF files from UTF-8 encoded HTML
+* [markdown-pdf](https://github.com/alanshaw/markdown-pdf) ⭐ 2,881 | 🐛 91 | 🌐 JavaScript | 📅 2023-10-19: Markdown to PDF converter
 * [fpdf2](https://pypi.org/project/fpdf2/): An Open Source Python library for generating PDFs
 * pdflatex (e.g. in [TexLive](https://www.tug.org/texlive/)): A LaTeX-to-PDF converter
 * [reportlab](https://pypi.org/project/reportlab/): An Open Source Python library for generating PDFs and graphics.
@@ -52,8 +52,8 @@ Anything that can produce PDF files from scratch:
 
 Anything that's used to edit an existing PDF file:
 
-* [OCRmyPDF](https://github.com/ocrmypdf/OCRmyPDF) ⭐ 35,420 | 🐛 69 | 🌐 Python | 📅 2026-11-27: adds an OCR text layer to scanned PDF files, allowing them to be searched
-* [pdfarranger](https://github.com/pdfarranger/pdfarranger) ⭐ 6,086 | 🐛 96 | 🌐 Python | 📅 2026-11-13: a small python-gtk application, which helps the user to merge or split pdf documents and rotate, crop and rearrange their pages using a graphical interface
+* [OCRmyPDF](https://github.com/ocrmypdf/OCRmyPDF) ⭐ 35,426 | 🐛 69 | 🌐 Python | 📅 2026-11-27: adds an OCR text layer to scanned PDF files, allowing them to be searched
+* [pdfarranger](https://github.com/pdfarranger/pdfarranger) ⭐ 6,088 | 🐛 95 | 🌐 Python | 📅 2026-11-13: a small python-gtk application, which helps the user to merge or split pdf documents and rotate, crop and rearrange their pages using a graphical interface
 
 ## File Analysis / Security
 
@@ -63,17 +63,17 @@ Anything that's used to edit an existing PDF file:
 
 ## Multi-Purpose Libraries
 
-* [PyMuPDF](https://github.com/pymupdf/PyMuPDF) ⭐ 11,216 | 🐛 80 | 🌐 Python | 📅 2026-11-27 ![](https://shields.io/badge/-extract-inactive) ![](https://shields.io/badge/-manipulate-inactive) ![](https://shields.io/badge/-render-inactive): Python bindings to MuPDF.
-* [pdfcpu](https://github.com/pdfcpu/pdfcpu) ⭐ 8,923 | 🐛 124 | 🌐 Go | 📅 2026-11-02 ![](https://shields.io/badge/-extract-inactive)  ![](https://shields.io/badge/-manipulate-inactive) ![](https://shields.io/badge/-create-inactive): batch processing and scripting via a rich command line
-* [pdf-lib](https://github.com/Hopding/pdf-lib) ⭐ 8,700 | 🐛 321 | 🌐 TypeScript | 📅 2024-07-17  ![](https://shields.io/badge/-manipulate-inactive) ![](https://shields.io/badge/-create-inactive): Create and modify PDF documents in any JavaScript environment
+* [PyMuPDF](https://github.com/pymupdf/PyMuPDF) ⭐ 11,220 | 🐛 82 | 🌐 Python | 📅 2026-11-28 ![](https://shields.io/badge/-extract-inactive) ![](https://shields.io/badge/-manipulate-inactive) ![](https://shields.io/badge/-render-inactive): Python bindings to MuPDF.
+* [pdfcpu](https://github.com/pdfcpu/pdfcpu) ⭐ 8,925 | 🐛 125 | 🌐 Go | 📅 2026-11-02 ![](https://shields.io/badge/-extract-inactive)  ![](https://shields.io/badge/-manipulate-inactive) ![](https://shields.io/badge/-create-inactive): batch processing and scripting via a rich command line
+* [pdf-lib](https://github.com/Hopding/pdf-lib) ⭐ 8,701 | 🐛 321 | 🌐 TypeScript | 📅 2024-07-17  ![](https://shields.io/badge/-manipulate-inactive) ![](https://shields.io/badge/-create-inactive): Create and modify PDF documents in any JavaScript environment
 * [borb](https://github.com/jorisschellekens/borb) ⭐ 3,588 | 🐛 9 | 🌐 Python | 📅 2026-11-08 ![](https://shields.io/badge/-extract-inactive)  ![](https://shields.io/badge/-manipulate-inactive) ![](https://shields.io/badge/-create-inactive): reading, creating and manipulating PDF files in python
 * [pikepdf](https://github.com/pikepdf/pikepdf) ⭐ 2,829 | 🐛 17 | 🌐 Python | 📅 2026-11-26 ![](https://shields.io/badge/-extract-inactive) ![](https://shields.io/badge/-manipulate-inactive): a Python library for reading and writing PDF, powered by qpdf
-* [pdf\_oxide](https://github.com/yfedoseev/pdf_oxide) ⭐ 1,217 | 🐛 287 | 🌐 Rust | 📅 2026-11-25 ![](https://shields.io/badge/-extract-inactive) ![](https://shields.io/badge/-manipulate-inactive) ![](https://shields.io/badge/-create-inactive): Fast PDF toolkit written in Rust with bindings for Python, Go, JavaScript/TypeScript, C#/.NET, Java, PHP, Ruby, and WASM. Text extraction, image extraction, markdown conversion, PDF creation and editing. MIT/Apache-2.0 licensed.
-* [pypdfium2](https://github.com/pypdfium2-team/pypdfium2) ⭐ 872 | 🐛 2 | 🌐 Python | 📅 2026-11-14 ![](https://shields.io/badge/-extract-inactive) ![](https://shields.io/badge/-manipulate-inactive) ![](https://shields.io/badge/-create-inactive) ![](https://shields.io/badge/-render-inactive): Python bindings to PDFium.
+* [pdf\_oxide](https://github.com/yfedoseev/pdf_oxide) ⭐ 1,219 | 🐛 282 | 🌐 Rust | 📅 2026-11-28 ![](https://shields.io/badge/-extract-inactive) ![](https://shields.io/badge/-manipulate-inactive) ![](https://shields.io/badge/-create-inactive): Fast PDF toolkit written in Rust with bindings for Python, Go, JavaScript/TypeScript, C#/.NET, Java, PHP, Ruby, and WASM. Text extraction, image extraction, markdown conversion, PDF creation and editing. MIT/Apache-2.0 licensed.
+* [pypdfium2](https://github.com/pypdfium2-team/pypdfium2) ⭐ 873 | 🐛 2 | 🌐 Python | 📅 2026-11-14 ![](https://shields.io/badge/-extract-inactive) ![](https://shields.io/badge/-manipulate-inactive) ![](https://shields.io/badge/-create-inactive) ![](https://shields.io/badge/-render-inactive): Python bindings to PDFium.
 * [pdftk](https://www.pdflabs.com/tools/pdftk-server/): command-line tool for working with PDFs. It is commonly used for client-side scripting or server-side processing of PDFs.
 * [pypdf](https://pypi.org/project/pypdf/) ![](https://shields.io/badge/-extract-inactive) ![](https://shields.io/badge/-manipulate-inactive): a free and open-source pure-python PDF library capable of splitting, merging, cropping, and transforming the pages of PDF files
 * [HexaPDF](https://hexapdf.gettalong.org): ![](https://shields.io/badge/-extract-inactive) ![](https://shields.io/badge/-manipulate-inactive) ![](https://shields.io/badge/-create-inactive): A pure Ruby PDF creation and manipulation library
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
